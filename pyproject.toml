@@ -12,6 +12,7 @@ dependencies = [
     "torchvision",
     "tiktoken",
     "transformers",
+    "matplotlib",
     ]
 
 [project.optional-dependencies]
